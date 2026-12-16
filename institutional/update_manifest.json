@@ -1,8 +1,8 @@
 {
   "phase5h_version": "phase5h-v1",
-  "status": "UPDATED",
+  "status": "ALREADY_CURRENT",
   "signal_date": "2026-12-15",
-  "previous_signal_date": "2026-12-11",
+  "previous_signal_date": "2026-12-15",
   "source": "tpex_official_daily_report",
   "quote_endpoint": "https://www.tpex.org.tw/web/stock/aftertrading/otc_quotes_no1430/stk_wn1430_result.php",
   "flow_endpoint": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php",
@@ -10,14 +10,11 @@
   "rolling_rows": 77885,
   "universe_stocks": 891,
   "latest_source_stocks": 747,
-  "required_source_stocks": 652,
-  "catchup_market_dates": [
-    "2026-12-14",
-    "2026-12-15"
-  ],
-  "catchup_market_date_count": 2,
+  "required_source_stocks": 647,
+  "catchup_market_dates": [],
+  "catchup_market_date_count": 0,
   "eligible_stocks": 225,
   "notification_rows": 1,
-  "generated_at": "2026-12-15T15:18:29+08:00",
-  "ready_to_send": 1
+  "generated_at": "2026-12-16T12:39:26+08:00",
+  "ready_to_send": 0
 }
