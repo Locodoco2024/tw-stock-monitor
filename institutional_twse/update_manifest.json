@@ -2,20 +2,20 @@
   "phase6d_version": "phase6d-v1",
   "status": "UPDATED",
   "market": "twse",
-  "signal_date": "2026-12-18",
-  "previous_signal_date": "2026-12-17",
+  "signal_date": "2026-12-21",
+  "previous_signal_date": "2026-12-18",
   "source": "twse_official_daily_report",
   "quote_endpoint": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX",
   "flow_endpoint": "https://www.twse.com.tw/rwd/zh/fund/T86",
   "model_signature": "2712388a500d6bffc146c6924df1e733ed8565556e3d9ea140751ebe948c851c",
-  "rolling_rows": 128118,
+  "rolling_rows": 128109,
   "universe_stocks": 1081,
   "required_source_stocks": 905,
   "catchup_market_dates": [
-    "2026-12-18"
+    "2026-12-21"
   ],
   "eligible_stocks": 276,
-  "notification_rows": 3,
+  "notification_rows": 4,
   "ready_to_send": 1,
-  "generated_at": "2026-12-19T00:11:13+08:00"
+  "generated_at": "2026-12-22T03:47:26+08:00"
 }
