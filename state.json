@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:36:05.663949+00:00",
+  "updated_at": "2026-12-22T07:08:51.255846+00:00",
   "records": {
     "ou:1815": {
       "active_profit_thresholds": [],
@@ -510,7 +510,11 @@
       "xiang|twse|P6D-TWSE-2344-2026-12-18|TWSE_TRACK_CONFIRMED|2026-12-18",
       "xiang|twse|P6D-TWSE-2006-2026-12-18|TWSE_TRACK_CONFIRMED|2026-12-18",
       "xiang|P5H-6223-2026-12-18|NEW_CANDIDATE|2026-12-18",
-      "xiang|P5H-5009-2026-11-20|DAY20_EXTEND|2026-12-18"
+      "xiang|P5H-5009-2026-11-20|DAY20_EXTEND|2026-12-18",
+      "xiang|twse|P6D-TWSE-2542-2026-12-21|TWSE_TRACK_CONFIRMED|2026-12-21",
+      "xiang|twse|P6D-TWSE-2618-2026-12-21|TWSE_TRACK_CONFIRMED|2026-12-21",
+      "xiang|twse|P6D-TWSE-2890-2026-12-21|TWSE_TRACK_CONFIRMED|2026-12-21",
+      "xiang|P5H-3675-2026-12-17|LAYOUT_CONFIRMED|2026-12-21"
     ]
   }
 }
